@@ -63,11 +63,11 @@ java -jar build/libs/upgrade-setup-version.jar \
 | :--- | :--- | :--- | :--- |
 | `--ticket` | `-t` | Jira ticket ID (used for commit messages) | Yes |
 | `--folder` | `-f` | Path to the Liferay Workspace root | Yes |
-| `--liferay-version`| `-l` | The target Liferay version (e.g., `dxp-2024.q4.0`) | Yes |
-| `--target-release` | `-tr` | Target release for Source Formatter (e.g., `2024.q4.0`) | Yes |
-| `--plugin-version` | `-p` | New Liferay Workspace plugin version | Yes |
-| `--gradle-version` | `-g` | New Gradle version (e.g., `8.5`) | Yes |
-| `--docker-compose` | `-d` | New Docker image tag | No |
+| `--new-liferay-version`| `-l` | The target Liferay version (e.g., `dxp-2024.q4.0`) | Yes |
+| `--source-formatter-version` | `-tr` | Target release for Source Formatter (e.g., `2024.q4.0`) | Yes |
+| `--gradle-plugin-workspace-version` | `-p` | New Liferay Workspace plugin version | Yes |
+| `--gradle-damon-version` | `-g` | New Gradle version (e.g., `8.5`) | Yes |
+| `--docker-compose-version` | `-d` | New Docker image tag | No |
 
 ## Project Structure
 
